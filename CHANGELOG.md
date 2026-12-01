@@ -26,6 +26,7 @@
 * Web Page Builder: reading options in their own section
 * Badges have WCAG AA contrast
 * Publish as a Web Page button and NEW badges have WCAG AA contrast
+* Headings that are links no longer have an empty link in front of them
 * `edit-link` follows the page being shown on GitHub and Codeberg sites
 * Updated ReadMe
 
