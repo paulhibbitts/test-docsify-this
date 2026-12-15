@@ -115,13 +115,15 @@ body {
 
 <h1 style="margin-top:6px;"><span class="subhead">Instantly Turn Markdown Files into Styled Web&nbsp;Pages</span></h1>
 
-This open-source web app, built on [Docsify](https://docsify.js.org), makes [Markdown](https://en.wikipedia.org/wiki/Markdown) publishing as simple as providing a file link. Publish and style pages or whole sites from GitHub or Codeberg – for reading, embedding or presenting – with no web server setup. Starting a guide or course? The [Docsify Site Starter](https://docsify-site-starter.hibbittsdesign.org/) sets one up, ready for you to edit and make your own.  
+This open-source web app, built on [Docsify](https://docsify.js.org), makes [Markdown](https://en.wikipedia.org/wiki/Markdown) publishing as simple as providing a file link. Publish and style pages or whole sites from GitHub or Codeberg – for reading, embedding or presenting – with no web server setup.  
 
 <div id="docsifythisurlbuilder">
 
 <h2 style="margin-top:0px;">Web Page Builder</h2>
 
-<p style="margin-bottom:-8px;">Transform your online Markdown files into styled, responsive web pages using the form below. Share the resulting page as a standalone link or embed it into almost any platform.</p>
+<p>Transform your online Markdown files into styled, responsive web pages using the form below. Share the resulting page as a standalone link or embed it into almost any platform.</p>
+
+<p style="margin-bottom:-8px;">Starting a guide, textbook or course instead? Try the <a href="https://docsify-site-starter.hibbittsdesign.org/">Docsify Site Starter</a>.</p>
 
 **Markdown File URL** (GitHub, Codeberg or raw source URL):  
 
