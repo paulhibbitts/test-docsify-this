@@ -123,7 +123,7 @@ This open-source web app, built on [Docsify](https://docsify.js.org), makes [Mar
 
 <p>Transform your online Markdown files into styled, responsive web pages using the form below. Share the resulting page as a standalone link or embed it into almost any platform.</p>
 
-<p style="margin-bottom:-8px;">Starting a guide, textbook or course instead? Try the <a href="https://docsify-site-starter.hibbittsdesign.org/">Docsify Site Starter</a>.</p>
+<p>Starting a guide, textbook or course? Try the <a href="https://docsify-site-starter.hibbittsdesign.org/">Docsify Site Starter</a>.</p>
 
 **Markdown File URL** (GitHub, Codeberg or raw source URL):  
 
