@@ -4,7 +4,7 @@
 
 **New:**
 * Card images on the left in rows (`card-images-side` with `card-list-rows`), as in Grav Open Publishing Space
-* Card titles in the heading colour, underlined only while the card is hovered (`card-titles-plain`, added to a card list)
+* Card titles in the heading colour, underlined, with a theme-coloured border, only while the card is hovered or focused (`card-titles-plain`, added to a card list)
 * The Web Page Builder's 'Edit this Page' link can go to the whole repository (one link on every page), in its own 'Edit this Page' Options section, also with `edit-link-type=repo`
 
 **Improved:**
