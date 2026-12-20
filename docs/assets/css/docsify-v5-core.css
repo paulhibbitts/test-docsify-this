@@ -1762,22 +1762,3 @@ input.template-button {
     display: none !important;
   }
 }
-
-/* A line that starts with a check icon (such as a workshop's You'll Leave With) lines up with list bullets:
-   the icon sits at the left of its box, and the line moves in to where a bullet starts */
-.markdown-section p:has(> i.fa-circle-check:first-child) {
-  padding-left: 0.45em;
-}
-
-/* two check lines in a row sit closer together, like a list (the space above the first and below the last stays) */
-.markdown-section p:has(> i.fa-circle-check:first-child):has(+ p > i.fa-circle-check:first-child) {
-  margin-bottom: 0.3em;
-}
-
-.markdown-section p:has(> i.fa-circle-check:first-child) + p:has(> i.fa-circle-check:first-child) {
-  margin-top: 0.3em;
-}
-
-.markdown-section p > i.fa-circle-check.fa-fw:first-child {
-  text-align: left;
-}
