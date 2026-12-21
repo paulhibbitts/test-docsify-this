@@ -898,6 +898,7 @@ body:has(.markdown-section:empty) :is(aside.sidebar, button.sidebar-toggle) {
   width: 1.6em;
   margin-left: -1.6em;
   line-height: inherit; /* the title's line height, not Font Awesome's 1, so the icon centres on the first line */
+  text-align: start; /* Font Awesome 7 centres each icon in its box: keep it at the start, beside or above the title */
   color: var(--theme-color);
 }
 
