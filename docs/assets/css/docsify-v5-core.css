@@ -886,6 +886,12 @@ body:has(.markdown-section:empty) :is(aside.sidebar, button.sidebar-toggle) {
   display: none;
 }
 
+/* Font Awesome 7 makes every icon 1.25em wide: an icon without fa-fw keeps its own width, as in Font Awesome 6, so
+   existing pages look the same (such as the gap after each week's icon on a Schedule) */
+.markdown-section :is(.fas, .far, .fab):not(.fa-fw) {
+  --fa-width: auto;
+}
+
 /* A card title with an icon at the start of its link, such as [:fas fa-rocket: Getting Started](...): the icon sits
    beside the title in the theme colour. The heading gets a hanging indent, so a long title wraps under its first word,
    not under the icon. The icon floats, so an underlined title link doesn't underline it */
