@@ -11,6 +11,7 @@
 * Card titles in the heading colour, underlined only while the card is hovered or focused (`card-titles-plain`, added to a card list)
 * Every card that is a link shows a theme-coloured border while hovered or focused
 * The Web Page Builder's 'Edit this Page' link can go to the whole repository (one link on every page), in its own 'Edit this Page' Options section, also with `edit-link-type=repo`
+* The Web Page Builder accepts a GitHub or Codeberg repository's address and shows its README
 * Font Awesome 7.3.1 (was 6.6.0), with its newer icons such as Internet Archive (`:fab fa-internet-archive:`)
 
 **Improved:**
