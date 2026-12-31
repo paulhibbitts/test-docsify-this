@@ -54,6 +54,8 @@
 * With a sidebar or navbar, the Web Page Builder's 'Edit this Page' link goes to each page's own file, not the repository's folder
 * The Page Table of Contents fits very narrow windows, with or without a sidebar
 * The Sidebar highlights the current page when a link goes straight to one of its sections
+* Pages and sites on Codeberg show again, now that Codeberg has closed raw.codeberg.page, and links already shared keep working
+* The Web Page Builder opens files from Codeberg repositories with names such as main-site or masterclass
 
 ## [2.3.0] - 12/01/2026
 
